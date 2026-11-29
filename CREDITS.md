@@ -15,6 +15,30 @@
 
 ---
 
+<a id="original-sources"></a>
+## Nguồn chính chủ / Original sources / 原作者与来源
+
+- [潜艇伟伟迷 (Qianting Weiweimi) · PvZ Hybrid Classic](https://space.bilibili.com/97213827)
+- [Trang Hybrid Classic và bản tải gốc / Hybrid Classic project and original downloads](https://www.pvzhe.com/hybrid)
+- [Hồ sơ tác giả trên PVZHE / Creator profile on PVZHE](https://www.pvzhe.com/users/6)
+- [Winlator · dự án upstream / Upstream project](https://github.com/brunodev85/winlator)
+- [Wine · dự án upstream / Upstream project](https://www.winehq.org/)
+- [Box64 · dự án upstream / Upstream project](https://github.com/ptitSeb/box64)
+- [Plants vs. Zombies · EA / PopCap](https://www.ea.com/games/plants-vs-zombies)
+- [Heagon · bản dịch và đóng gói Android / Android localization and packaging](https://github.com/Heagon)
+
+**Thành phần đóng gói / Bundled components.** The Windows game files, the Android compatibility runtime and the community font `PvZ2-VH Bold` have separate attribution and licensing requirements. The exact community font provenance has yet to be verified. Refer to the upstream notices for the specific runtime components shipped in the APK. EA’s mod policy excludes redistributing game files with mods for premium games.
+
+### Quyền sử dụng / Rights and permissions / 权利与许可
+
+Đây là bản Việt hóa và Anh hóa Android do cộng đồng thực hiện. Quyền đối với thương hiệu, tài nguyên trò chơi, nội dung do nhóm làm game bổ sung và các thành phần bên thứ ba thuộc các chủ thể tương ứng. Dẫn nguồn và phát hành miễn phí không thay thế quyền phân phối lại tệp APK hoặc tài nguyên. Nếu cần đính chính ghi công hoặc báo vấn đề về quyền, vui lòng [liên hệ qua GitHub Issues](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/issues).
+
+This is an unofficial Android fan localization. Game assets, trademarks and third-party materials remain with their respective rights holders. Attribution and free distribution do not grant a redistribution license. Review the upstream permissions and the [EA policy for Plants vs. Zombies mods](https://help.ea.com/en/articles/plants-vs-zombies/mod-policy/) before redistributing game files.
+
+本项目是非官方 Android 本地化。商标、游戏素材及第三方内容的权利归各自权利人。署名和免费发布并不等于获得再分发许可。
+
+---
+
 <a id="vi-bản-việt-hóa"></a>
 ## [VI] Bản Việt Hóa — Vinh Danh Tác Giả &amp; Nguồn Gốc Chính Thống
 
@@ -29,7 +53,7 @@ Bộ cài đặt đa ngôn ngữ **Plants vs. Zombies: Hybrid Classic (Android v
 - **Trò chơi &amp; Thương hiệu gốc:** *Plants vs. Zombies* là thương hiệu đã đăng ký thuộc quyền sở hữu của **Electronic Arts Inc. (EA) / PopCap Games**.
 
 ### 2. Dịch Thuật Đa Ngôn Ngữ (`[EN]` English &amp; `[VI]` Việt Hóa), Tối Ưu Hiệu Năng &amp; Đóng Gói Android
-- **Thực hiện &amp; duy trì bởi:** **Heagon** ([https://github.com/Heagon/pvz-hybrid-classic-android](https://github.com/Heagon/pvz-hybrid-classic-android))
+- **Thực hiện &amp; duy trì bởi:** **Heagon** ([https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android))
   - **Biên dịch hoàn chỉnh 100% (`[EN]` + `[VI]`):** Toàn bộ **3.309 chuỗi** văn bản trong `main.pak/properties/` (`LawnStrings`, `NewPlantStrings`, `NewZombieStrings`, `NewLawnStrings`, `NewLevelStrings`, `NewWisdomStrings`, `NewShopStrings`, `NewPropStrings`, `NewAcheesementsStrings`, kèm **437 mô tả Cây/Zombie/Tướng tinh gọn vừa khung**), và **1.038 chuỗi duy nhất (1.421 tham chiếu mã &amp; bảng con trỏ)** bên trong `PlantsVsZombies.exe`.
   - **Việt hóa &amp; Anh hóa Texture giao diện:** Vẽ lại **171 ảnh giao diện, bảng gỗ, bia đá, bìa sách chương, bản đồ Thời Không/Bí Cảnh, thanh tiến độ &amp; nút bấm** cho mỗi ngôn ngữ (`180` mục ghi đè vào `main.pak` tính cả 9 tệp `properties`), tích hợp font **PvZ2-VH Bold** đầy đủ dấu tiếng Việt sắc nét.
   - **Bản vá Engine UTF-8 (`gdi42.dll`), Tối Ưu Hiệu Năng (`OPT 1–13`) &amp; Vá Lỗi Ổn Định:** Vá `MultiByteToWideChar` (`CP936` → `CP_UTF8`) + bộ đệm Glyph Atlas O(1) trên `gdi42.dll`; nhúng đầy đủ Unicode/Tiếng Việt có dấu vào tất cả **6 font `.ttf`**; tối ưu bộ vẽ Direct3D (`Universal Sprite Atlas + 3072-vertex batcher`, `1-Quad Baked Seed-Card Atlas`, `HasSeedType` O(1) memo, chọn nóng **`30 / 60 / 90 / 120 FPS`** giữ nguyên tốc độ game `100.00 Hz`) cùng các bản vá nút `Menu` 1 chạm, `Tôi Là Zombie`, `Xem Bãi Cỏ`, chống crash `Hero`/`LAA`.
@@ -56,7 +80,7 @@ This unofficial standalone Android localization suite brings **Plants vs. Zombie
 - **Original Franchise:** *Plants vs. Zombies* is a registered trademark of **Electronic Arts Inc. (EA) / PopCap Games**.
 
 ### 2. Complete `[EN]` + `[VI]` Localization, Engine Optimization &amp; Android Packaging
-- **Maintained by:** **Heagon** ([https://github.com/Heagon/pvz-hybrid-classic-android](https://github.com/Heagon/pvz-hybrid-classic-android))
+- **Maintained by:** **Heagon** ([https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android))
   - **100% Text &amp; Almanac Coverage:** Translated all **3,309 property strings** (`LawnStrings`, `NewPlantStrings`, `NewZombieStrings`, `NewLawnStrings`, `NewLevelStrings`, `NewWisdomStrings`, `NewShopStrings`, `NewPropStrings`, `NewAcheesementsStrings`, with **437 Almanac descriptions refitted** cleanly inside cards) plus **1,038 unique hardcoded strings (1,421 code &amp; pointer-table references)** inside `PlantsVsZombies.exe`.
   - **Localized Artwork:** Redrawn **171 UI textures, wood signs, gravestones, chapter book covers, Space-Time / Secret Realm map nodes, progress meters &amp; buttons** per language (`180` overridden `main.pak` assets including `9` properties files) using bold game typography (`PvZ2-VH Bold` &amp; custom vector-aligned lettering).
   - **Engine UTF-8 Shim, Performance (`OPT 1–13`) &amp; Stability Patches:** Binary-patched `gdi42.dll` (`CP936` GBK → `65001` `CP_UTF8` + O(1) Glyph Atlas), merged complete Latin Extended + Vietnamese diacritics via `fontTools` into all 6 runtime `.ttf` fonts, Direct3D sprite-atlas &amp; `3072`-vertex batching, 1-quad baked seed-card atlas, live **`30 / 60 / 90 / 120 FPS`** selector with exact `100.00 Hz` logic parity, plus 1-tap Menu/Shovel, I-Zombie, ViewLawn, Hero, and LAA crash fixes.
@@ -83,7 +107,7 @@ This unofficial standalone Android localization suite brings **Plants vs. Zombie
 - **原作版权声明：** 《植物大战僵尸》（*Plants vs. Zombies*）商标及原作版权归 **Electronic Arts Inc. (EA) / PopCap Games** 所有。
 
 ### 2. 安卓独立整合包、性能优化与英/越本地化
-- **开发与维护：** **Heagon** ([https://github.com/Heagon/pvz-hybrid-classic-android](https://github.com/Heagon/pvz-hybrid-classic-android))
+- **开发与维护：** **Heagon** ([https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android))
   - **100% 双语本地化与图鉴排版优化：** 完整精翻 `main.pak/properties/` 内全部 **3,309 条**图鉴与关卡文本（含 **437 条植物/僵尸/英雄图鉴描述精简重排**），并补全 `PlantsVsZombies.exe` 硬编码的 **1,038 条独立词条（共 1,421 处引用）**。
   - **171 张界面贴图重绘：** 为英、越双语各重制 171 张界面、木牌、书皮、地图节点、进度条与按钮贴图（连同 9 个属性文件共替换 `main.pak` 内 180 项资源）。
   - **引擎级 UTF-8 补丁、性能优化 (`OPT 1–13`) 与稳定性修复：** 改造 `gdi42.dll` UTF-8 + O(1) 字形图集与 6 套 Unicode `.ttf` 字库；实现 Direct3D 精灵图集批处理、单四边形选卡缓存、`HasSeedType` O(1) 缓存、实时 **`30 / 60 / 90 / 120 FPS`** 帧率切换（保持 `100.00 Hz` 原速逻辑），以及单点菜单、我是僵尸、查看草坪与英雄/大内存防崩溃补丁。

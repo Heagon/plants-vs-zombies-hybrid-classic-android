@@ -2,7 +2,7 @@
 
 Unofficial Plants vs. Zombies: Hybrid Classic Android APK downloads in English and Vietnamese (Việt hóa).
 
-[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md)
+[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources)
 
 <p align="center">
   <img src="assets/hero-en.svg" width="880" alt="Plants vs. Zombies: Hybrid Classic — Standalone Android Multi-Language Suite">
