@@ -1,9 +1,13 @@
+# PvZ Hybrid Classic Android APK – English & Việt hóa
+
+Unofficial Plants vs. Zombies: Hybrid Classic Android APK downloads in English and Vietnamese (Việt hóa).
+
 <p align="center">
   <img src="assets/hero-en.svg" width="880" alt="Plants vs. Zombies: Hybrid Classic — Standalone Android Multi-Language Suite">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/pvz-hybrid-classic-android/releases/tag/v3.20.1-B.0.2"><img src="https://img.shields.io/badge/Release-v3.20.1--B.0.2-238636?style=flat-square&logo=android&logoColor=white" alt="Release v3.20.1-B.0.2"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2"><img src="https://img.shields.io/badge/Release-v3.20.1--B.0.2-238636?style=flat-square&logo=android&logoColor=white" alt="Release v3.20.1-B.0.2"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Builds-B.0.2_(Latest)-0969da?style=flat-square" alt="Build History"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
   <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Save_Data-100%25_Preserved-2ea043?style=flat-square" alt="100% Save Preserved"></a>
@@ -37,13 +41,13 @@
 > [!TIP]
 > **100% Save-Preserving Versioned APKs (`B.x.y`):** Every build has its own dedicated GitHub Release and filename (`PvZ-Hybrid-Classic-3.20.1-<Lang>-B.x.y.apk`) so you can always tell new builds from old builds, trace every fix, or roll back cleanly. All editions (**`[EN]`**, **`[VI]`**, **`[CN]`**) share package ID `com.pvzh.cls` and the unified **Release Keystore** — simply **install over your existing app (Update, never uninstall)** to upgrade, switch languages, or roll back with 100% save preservation!
 
-Full release notes & fixes: **[GitHub Release `v3.20.1-B.0.2`](https://github.com/Heagon/pvz-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)** · Build history & rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)** ([Previous `v3.20.1-B.0.1`](https://github.com/Heagon/pvz-hybrid-classic-android/releases/tag/v3.20.1-B.0.1))
+Full release notes & fixes: **[GitHub Release `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)** · Build history & rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)** ([Previous `v3.20.1-B.0.1`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.1))
 
 | Edition | Size | Summary | Direct Download |
 | :--- | :---: | :--- | :---: |
-| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | Complete English build (3,309 property strings + 437 refitted Almanac entries, 1,038 EXE strings / 1,421 refs, 171 localized UI textures, **live `30/60/90/120 FPS` selector + `50.5–89.2 FPS` non-combat + `OPT 8–13` + `PAD` toolbar + 1-tap Menu / I-Zombie / ViewLawn / Hero / LAA fixes**) | <a href="https://github.com/Heagon/pvz-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download English B.0.2 APK"></a> |
-| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | Complete accented Vietnamese build (3,309 property strings + 437 refitted Almanac entries, 1,038 EXE strings / 1,421 refs, 171 VI textures, 6 merged Unicode `.ttf` fonts, **live `30/60/90/120 FPS` selector + `50.5–89.2 FPS` non-combat + `OPT 8–13` + `PAD` toolbar + all fixes**) | <a href="https://github.com/Heagon/pvz-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Vietnamese B.0.2 APK"></a> |
-| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | Original Chinese v3.20.1 by **[潜艇伟伟迷](https://space.bilibili.com/97213827)**, bundled standalone with **live `30/60/90/120 FPS` + `OPT 8–13` + `PAD` toolbar + all crash/gameplay fixes** and signed with the unified keystore | <a href="https://github.com/Heagon/pvz-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Chinese Raw B.0.2 APK"></a> |
+| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | Complete English build (3,309 property strings + 437 refitted Almanac entries, 1,038 EXE strings / 1,421 refs, 171 localized UI textures, **live `30/60/90/120 FPS` selector + `50.5–89.2 FPS` non-combat + `OPT 8–13` + `PAD` toolbar + 1-tap Menu / I-Zombie / ViewLawn / Hero / LAA fixes**) | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download English B.0.2 APK"></a> |
+| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | Complete accented Vietnamese build (3,309 property strings + 437 refitted Almanac entries, 1,038 EXE strings / 1,421 refs, 171 VI textures, 6 merged Unicode `.ttf` fonts, **live `30/60/90/120 FPS` selector + `50.5–89.2 FPS` non-combat + `OPT 8–13` + `PAD` toolbar + all fixes**) | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Vietnamese B.0.2 APK"></a> |
+| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | Original Chinese v3.20.1 by **[潜艇伟伟迷](https://space.bilibili.com/97213827)**, bundled standalone with **live `30/60/90/120 FPS` + `OPT 8–13` + `PAD` toolbar + all crash/gameplay fixes** and signed with the unified keystore | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Chinese Raw B.0.2 APK"></a> |
 
 <details>
 <summary><b>🔐 APK Verification &amp; SHA-256 Checksums (`v3.20.1-B.0.2`)</b></summary>
@@ -139,7 +143,7 @@ Full official attribution page: **[`CREDITS.md`](CREDITS.md#en-english)**
 | :--- | :--- | :--- |
 | **Original Mod**<br>*PvZ Hybrid Classic*<br>(植物大战僵尸杂交版经典版) | • **Qianting Weiweimi (潜艇伟伟迷)** — Creator, Game Design &amp; Lead Developer<br>• **In-Game Credited Contributors:** 小小咩MS, AXH弦, 一只吴铭仕哒, 沉默寡言白河愁 | [Official Bilibili](https://space.bilibili.com/97213827) · [Official Website (`pvzhe.com`)](https://pvzhe.com) |
 | **Original Game Franchise** | • **Electronic Arts Inc. (EA) / PopCap Games** — Original *Plants vs. Zombies* | [CREDITS.md](CREDITS.md#en-english) |
-| **Localization (`[EN]` / `[VI]`), Engine Optimization &amp; Android Packaging** | • **Heagon** — 3,309 property strings + 1,038 EXE strings (1,421 refs), 171 localized UI textures/lang, `gdi42.dll` UTF-8 + O(1) Glyph Atlas, 6 merged Unicode fonts, `OPT 1–13` (`30/60/90/120 FPS` + `100 Hz` parity), gameplay/crash fixes, `PAD` toolbar &amp; standalone `com.pvzh.cls` packaging | [GitHub Repository](https://github.com/Heagon/pvz-hybrid-classic-android) |
+| **Localization (`[EN]` / `[VI]`), Engine Optimization &amp; Android Packaging** | • **Heagon** — 3,309 property strings + 1,038 EXE strings (1,421 refs), 171 localized UI textures/lang, `gdi42.dll` UTF-8 + O(1) Glyph Atlas, 6 merged Unicode fonts, `OPT 1–13` (`30/60/90/120 FPS` + `100 Hz` parity), gameplay/crash fixes, `PAD` toolbar &amp; standalone `com.pvzh.cls` packaging | [GitHub Repository](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android) |
 | **Open-Source Tooling** | [Winlator](https://github.com/brunodev85/winlator) (`Box64` · `Wine`), [MinGW-w64 / w64devkit](https://github.com/skeeto/w64devkit), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [Apktool](https://apktool.org/), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer), [Zstandard](https://github.com/facebook/zstd) | See [CREDITS.md](CREDITS.md#en-english) |
 
 ---
