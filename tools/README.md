@@ -34,6 +34,7 @@ Reference build, optimization, localization &amp; release scripts used to assemb
 | `compile_properties.py` | Compiles and validates 3,309 translated strings across all 9 `properties/*.txt` files (including 437 refitted Almanac descriptions). |
 | `repack_pak.py` | Rebuilds PopCap `main.pak` (XOR `0xF7`) substituting 180 localized properties and UI textures case-insensitively. |
 | `patch_tzst_runtime.py` | Rewrites hardcoded container paths inside runtime `.tzst` archives to `com.pvzh.cls`. |
+| `pvz_controls.py` | Provides the Java overlay and input bridge for the Winlator shell. PAD labels, shortcuts and help use the edition stamped in `assets/pvz_edition.txt`. Recompile the shell DEX after updating this source. |
 | `pack_apk.py` | Stages `game_stage_{cn,en,vi}`, builds `pvz_game_*.tzst`, embeds 4-byte-aligned `ZIP_STORED` payloads inside `base_shell.apk`, stamps `pvz_edition.txt` with `B.x.y` (e.g. `v3.20.1-VI-B.0.2`), and signs versioned APKs (`PvZ-Hybrid-Classic-3.20.1-<Lang>-B.x.y.apk`). |
 | `publish_release.py` | Creates a new **immutable** GitHub Release (`v<Ver>-B.x.y`) with SHA-256 verification and refuses to overwrite any existing release tag. |
 
