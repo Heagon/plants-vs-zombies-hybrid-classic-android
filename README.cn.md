@@ -1,4 +1,4 @@
-[下载 APK](#downloads) · [安装指南](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [English](README.md) · [制作名单与原作者来源](CREDITS.md#original-sources)
+[下载 APK](#downloads) · [安装指南](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [English](README.md) · [制作名单与原作者来源](CREDITS.md#original-sources) · [四款 PvZ 下载总页](https://heagon.github.io/plants-vs-zombies-fusion-android/?lang=cn)
 
 <p align="center">
   <img src="assets/hero-cn.svg" width="880" alt="植物大战僵尸杂交版经典版 — 安卓独立多语言整合套件">
@@ -8,7 +8,7 @@
   <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2"><img src="https://img.shields.io/badge/%E5%8F%91%E5%B8%83%E7%89%88%E6%9C%AC-v3.20.1--B.0.2-238636?style=flat-square&logo=android&logoColor=white" alt="版本 v3.20.1-B.0.2"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA-B.0.2_(%E6%9C%80%E6%96%B0)-0969da?style=flat-square" alt="构建历史"></a>
   <a href="docs/INSTALL.md#cn-简体中文"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
-  <a href="docs/UPDATE.md#cn-简体中文"><img src="https://img.shields.io/badge/%E6%9C%AC%E5%9C%B0%E5%AD%98%E6%A1%A3-100%25_%E6%97%A0%E6%8D%9F%E4%BF%9D%E7%95%99-2ea043?style=flat-square" alt="100% 保留存档"></a>
+<a href="docs/UPDATE.md#cn-简体中文"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
   <a href="CREDITS.md#cn-简体中文"><img src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E5%8C%85%E5%90%8D-com.pvzh.cls-8957e5?style=flat-square" alt="包名 com.pvzh.cls"></a>
 </p>
 
@@ -36,16 +36,17 @@
 <a id="downloads"></a>
 ## 📥 独立整合 APK 下载 — `v3.20.1` (构建 `B.0.2` · 最新)
 
-> [!TIP]
-> **独立构建编号 `B.x.y` · 统一签名 100% 无损保留存档：** 每次发布均拥有独立文件名与 GitHub Release 页面（`PvZ-Hybrid-Classic-3.20.1-<语言>-B.x.y.apk`），方便区分新旧版本、查阅修复记录并支持随时无损回退。三语版本共享包名 `com.pvzh.cls` 与官方 **Release Keystore**——只需**直接覆盖安装（切勿卸载）**即可升级、切换语言或回退且 100% 保留存档！
+**设备要求：** Android 8.0 或以上、64 位 ARM（arm64-v8a），约 1.8 GB 可用空间。
+
+**更新或切换版本前：** 请先备份存档。安装包兼容且包名、签名一致时，请选择**更新**以覆盖安装，并保留已安装的应用。备份与签名冲突处理见[安装指南](docs/INSTALL.md#cn-简体中文)。
 
 完整更新日志与修复清单：**[GitHub Release `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)** · 构建历史与旧版归档：**[`CHANGELOG.md`](CHANGELOG.md)**（[基线版 `v3.20.1-B.0.1`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.1)）
 
 | 语言版本 | 文件大小 | 版本说明 | 直接下载 |
 | :--- | :---: | :--- | :---: |
-| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | 保留 **[潜艇伟伟迷](https://space.bilibili.com/97213827)** v3.20.1 原版内容与字体，内置 **实时 `30/60/90/120 FPS` 切换 + `50.5–89.2 FPS` 非战斗帧率 + `OPT 8–13` + `PAD` 工具栏 + 菜单/我是僵尸/查看草坪/防崩溃补丁** | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版 B.0.2 APK"></a> |
-| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | 完整英文本地化（3,309 属性词条 + 437 图鉴重排、1,038 EXE 词条 / 1,421 引用、171 张贴图、**实时 `30/60/90/120 FPS` + `OPT 8–13` + `PAD` 工具栏 + 全部修复**） | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载英文版 B.0.2 APK"></a> |
-| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | 完整越南语本地化（3,309 属性词条 + 437 图鉴重排、1,038 EXE 词条 / 1,421 引用、171 张越化贴图、6 套声调 `.ttf` 字库、**实时 `30/60/90/120 FPS` + `OPT 8–13` + `PAD` 工具栏 + 全部修复**） | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载越化版 B.0.2 APK"></a> |
+| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | 中文原版 | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版 B.0.2 APK"></a> |
+| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | 英文版 | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载英文版 B.0.2 APK"></a> |
+| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | 越南语版 | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载越化版 B.0.2 APK"></a> |
 
 <details>
 <summary><b>🔐 APK 校验信息与 SHA-256 哈希表 (`v3.20.1-B.0.2`)</b></summary>

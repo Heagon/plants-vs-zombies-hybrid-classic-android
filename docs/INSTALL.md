@@ -34,7 +34,7 @@
 2. **Cấp quyền cài đặt tệp APK (nếu cài lần đầu):**
    - Vào **Cài đặt → Ứng dụng → Trình duyệt / Quản lý tệp** → Bật **Cho phép cài đặt ứng dụng không rõ nguồn gốc**.
 3. **Mở tệp APK và bấm Cài đặt (Install):**
-   - Nếu đang dùng một bản ngôn ngữ khác từ cùng kho này, chỉ cần bấm **Cập nhật / Cài đặt đè (Update)** (**không gỡ bản cũ**) để giữ nguyên 100% file save.
+   - **Nếu đang dùng APK tương thích từ kho này:** Sao lưu tiến trình, sau đó chọn **Cập nhật** để cài đè khi chữ ký trùng nhau. Giữ ứng dụng đang cài.
 4. **Chờ giải nén lần đầu (~20–45 giây):**
    - Màn hình khởi động tích hợp sẽ tự giải nén Linux/Wine runtime, bộ nhớ đệm container và dữ liệu game **PvZ Hybrid Classic v3.20.1**, đồng thời tạo sẵn hồ sơ `Player` để vào thẳng menu chính.
 5. **Điều khiển trong game trên cảm ứng:**
@@ -65,7 +65,7 @@
 2. **Allow Unknown Apps (first-time sideloading):**
    - Go to **Settings → Apps → (Your Browser / File Manager)** → Enable **Install unknown apps**.
 3. **Open the APK and tap Install:**
-   - Already playing another language from this repo? Simply tap **Update / Install over existing app** (**never uninstall**) to preserve 100% of your save data.
+   - **For a compatible APK from this repository:** Back up your progress, then choose **Update** to install over the existing app when the signing certificate matches. Keep the existing app installed.
 4. **Wait for First-Time Extraction (~20–45s):**
    - The built-in launcher automatically sets up the Wine/Box64 runtime, extracts the game archive, pre-seeds a default `"Player"` profile, and launches *PvZ Hybrid Classic v3.20.1* in fullscreen.
 5. **Touch Controls & Shortcuts:**

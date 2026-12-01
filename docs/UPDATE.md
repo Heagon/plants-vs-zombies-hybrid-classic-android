@@ -33,7 +33,7 @@ Tiến trình chơi (*PopCap `users.dat` + `user1.dat`...*) được lưu bên t
 ```
 Trên Android, chỉ khi bạn **Gỡ cài đặt (Uninstall)** hoặc tự tay xóa dữ liệu ứng dụng thì hệ điều hành mới xóa thư mục dữ liệu nội bộ này.
 
-### Cơ chế giữ Save 100% khi nâng cấp, quay lại bản cũ (`B.x.y`) hoặc đổi ngôn ngữ
+### Cách giữ save khi nâng cấp, quay lại bản cũ (`B.x.y`) hoặc đổi ngôn ngữ
 - **Đồng nhất chữ ký số &amp; `versionCode` (`3201`):** Cả 3 ngôn ngữ (**`[VI]`**, **`[EN]`**, **`[CN]`**) và mọi bản build (`B.0.1`, `B.0.2`, ...) đều dùng chung mã gói `com.pvzh.cls`, cùng `versionCode` và cùng một khóa ký phát hành chính thức.
 - **Tự động cập nhật tài nguyên qua tem `pvz_edition.txt` (`v3.20.1-VI-B.0.2`):** Khi bạn cài đè bản build mới (`B.0.1 → B.0.2`), quay lại bản build trước (`B.0.2 → B.0.1`), hoặc đổi ngôn ngữ (`[VI]` ↔ `[EN]` ↔ `[CN]`), launcher phát hiện `pvz_edition.txt` khác và chỉ giải nén đè lại thư mục `files/pvz_game/` — **hoàn toàn không đụng tới thư mục `yourdata/` chứa save**!
 - **Chuyển ngôn ngữ hoặc phiên bản build mọi lúc:** Mở tệp APK tương ứng trong mục [Releases](https://github.com/Heagon/pvz-hybrid-classic-android/releases) (xem bảng lịch sử tại [`CHANGELOG.md`](../CHANGELOG.md)) → bấm **Cập nhật** → vào lại đúng màn đang chơi trong vài giây.

@@ -11,7 +11,7 @@
 - **APK Naming Format:** `<GameName>-<GameVersion>-<Language>-<BuildID>.apk`
   - Example: `PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk`
 - **GitHub Release Tag Format:** `v<GameVersion>-<BuildID>` (e.g. `v3.20.1-B.0.1`, `v3.20.1-B.0.2`)
-- **Immutability & Rollback:** Every build is published as its **own separate GitHub Release** and never overwrites previous builds. All builds share package ID `com.pvzh.cls` (`versionCode: 3201`) and the unified Release Keystore, with the build ID stamped inside `assets/pvz_edition.txt` — so you can **upgrade (`B.0.1 → B.0.2`) OR roll back (`B.0.2 → B.0.1`) in-place (Update, never uninstall)** with 100% save preservation if you ever need to trace or bisect an issue.
+- **Immutability & Rollback:** Every build is published as its **own separate GitHub Release** and never overwrites previous builds. The editions share package ID `com.pvzh.cls` and a signing certificate. Back up your save before switching builds. Use an in-place update for compatible APKs. See the [installation guide](docs/INSTALL.md) if Android reports a signing conflict.
 
 ---
 
