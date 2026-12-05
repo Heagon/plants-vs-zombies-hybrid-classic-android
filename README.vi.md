@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2"><img src="https://img.shields.io/badge/Phi%C3%AAn_B%E1%BA%A3n-v3.20.1--B.0.2-238636?style=flat-square&logo=android&logoColor=white" alt="Phiên bản v3.20.1-B.0.2"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/B%E1%BA%A3n_Build-B.0.2_(M%E1%BB%9Bi_Nh%E1%BA%A5t)-0969da?style=flat-square" alt="Lịch sử bản build"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.6"><img src="https://img.shields.io/badge/Phi%C3%AAn_B%E1%BA%A3n-v3.20.1--B.0.6-238636?style=flat-square&logo=android&logoColor=white" alt="Phiên bản v3.20.1-B.0.6"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/B%E1%BA%A3n_Build-B.0.6_(M%E1%BB%9Bi_Nh%E1%BA%A5t)-0969da?style=flat-square" alt="Lịch sử bản build"></a>
   <a href="docs/INSTALL.md#vi-bản-việt-hóa"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md#vi-bản-việt-hóa"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
   <a href="CREDITS.md#vi-bản-việt-hóa"><img src="https://img.shields.io/badge/M%C3%A3_G%C3%B3i-com.pvzh.cls-8957e5?style=flat-square" alt="Mã gói com.pvzh.cls"></a>
@@ -34,31 +34,27 @@
 ---
 
 <a id="downloads"></a>
-## 📥 Tải Về Bộ Cài APK Độc Lập — `v3.20.1` (Bản Build `B.0.2` · Mới Nhất)
+## 📥 Tải Bộ Cài APK All-in-One (`CN · EN · VI`) — `v3.20.1` (Build `B.0.6` · Mới Nhất)
 
-**Yêu cầu:** Android 8.0 trở lên, chip ARM 64-bit (arm64-v8a) và khoảng 1,8 GB bộ nhớ trống.
+**Yêu cầu:** Android 8.0 trở lên, chip ARM 64-bit (`arm64-v8a`) và khoảng 1,8 GB bộ nhớ trống.
 
-**Trước khi cập nhật hoặc đổi bản:** Sao lưu tiến trình. Nếu APK tương thích, có cùng mã gói và chữ ký, hãy chọn **Cập nhật** để cài đè và giữ ứng dụng đang cài. Xem [hướng dẫn cài đặt](docs/INSTALL.md#vi-bản-việt-hóa) để sao lưu và xử lý lỗi chữ ký.
+**Gộp cả 3 ngôn ngữ (`Tiếng Việt`, `English`, `简体中文`) trong 1 APK duy nhất:** Vào **Cài đặt (Options)** ngay trong game -> bấm nút ngôn ngữ hiện tại để chọn ngôn ngữ qua popup **2 bước có Xác nhận / Hủy** (**Hủy** giữ Wine chạy bình thường không mất trận; **Xác nhận** tự khởi động lại sạch sang ngôn ngữ mới). Cài đè trực tiếp lên `B.0.2` (**Cập nhật — tuyệt đối không gỡ**) để giữ 100% file save `yourdata/`.
 
-Chi tiết bản phát hành &amp; danh sách lỗi đã sửa: **[GitHub Release `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)** · Lịch sử build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)** ([Bản nền `v3.20.1-B.0.1`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.1))
+Chi tiết bản phát hành &amp; danh sách sửa lỗi: **[GitHub Release `v3.20.1-B.0.6`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.6)** · Lịch sử build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)** ([Bản `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2))
 
-| Phiên bản ngôn ngữ | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
+| Phiên bản | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
 | :--- | :---: | :--- | :---: |
-| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | Bản Việt hóa | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Bản Việt Hóa B.0.2"></a> |
-| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | Bản tiếng Anh | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Tiếng Anh B.0.2"></a> |
-| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | Bản Trung gốc | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Trung Gốc B.0.2"></a> |
+| **`[All-in-One]` CN · EN · VI (`B.0.6`)** | `497.25 MiB` (`521.4 MB`) | APK gộp 3 ngôn ngữ **VI · EN · CN** với menu đổi ngôn ngữ 2 bước trong Options, tối ưu FPS `OPT 1–13` &amp; thanh điều khiển `PAD`. | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.6/PvZ-Hybrid-Classic-3.20.1-CN-EN-VI-B.0.6.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK All-in-One B.0.6"></a> |
 
 <details>
-<summary><b>🔐 Kiểm Tra Tính Toàn Vẹn &amp; Mã SHA-256 Chính Thức (`v3.20.1-B.0.2`)</b></summary>
+<summary><b>🔐 Kiểm Tra Tính Toàn Vẹn &amp; Mã SHA-256 Chính Thức (`v3.20.1-B.0.6`)</b></summary>
 
-- **Tên gói:** `com.pvzh.cls` · **Phiên bản:** `3.20.1` (`versionCode: 3201`) · **Bản Build:** `B.0.2`
-- **Chữ ký số chung (Cert SHA-256):** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
+- **Tên gói:** `com.pvzh.cls` · **Phiên bản:** `3.20.1` (`versionCode: 3201`) · **Bản Build:** `B.0.6`
+- **Chữ ký số phát hành:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 
-| Tên tệp APK | Kích thước chuẩn (Bytes) | SHA-256 |
+| Tệp APK | Kích thước (Byte) | SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk` | `406,718,680` | `f3c00fc4db478ce06c3872cc30ca0b910d5dbf16b53966b030da6aef1c0cedb5` |
-| `PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk` | `406,554,840` | `c299cf884bc665fa244455c9a01ea029f237676f8f5b08c80be987d80b0f8098` |
-| `PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk` | `408,393,944` | `799db80d71d0441073a26cc3a8da03accb87332a6f41e1d9cc70b15b079f110e` |
+| `PvZ-Hybrid-Classic-3.20.1-CN-EN-VI-B.0.6.apk` | `521,406,824` | `53704479a51bd23527af1fbf3559c671647a7b7e2893597631d4351d92b9ce2a` |
 
 </details>
 

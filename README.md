@@ -9,8 +9,8 @@ Unofficial Plants vs. Zombies: Hybrid Classic Android APK downloads in English a
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2"><img src="https://img.shields.io/badge/Release-v3.20.1--B.0.2-238636?style=flat-square&logo=android&logoColor=white" alt="Release v3.20.1-B.0.2"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Builds-B.0.2_(Latest)-0969da?style=flat-square" alt="Build History"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.6"><img src="https://img.shields.io/badge/Release-v3.20.1--B.0.6-238636?style=flat-square&logo=android&logoColor=white" alt="Release v3.20.1-B.0.6"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Builds-B.0.6_(Latest)-0969da?style=flat-square" alt="Build History"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
   <a href="CREDITS.md"><img src="https://img.shields.io/badge/Package_ID-com.pvzh.cls-8957e5?style=flat-square" alt="Package com.pvzh.cls"></a>
@@ -38,31 +38,27 @@ Unofficial Plants vs. Zombies: Hybrid Classic Android APK downloads in English a
 ---
 
 <a id="downloads"></a>
-## 📥 APK Downloads — `v3.20.1` (Build `B.0.2` · Latest)
+## 📥 APK Downloads — `v3.20.1` (Build `B.0.6` · All-in-One `CN · EN · VI` · Latest)
 
 **Requirements:** Android 8.0+, 64-bit ARM (arm64-v8a), and about 1.8 GB of free storage.
 
-**Before updating or switching editions:** Back up your save. For a compatible APK with the same package name and signing certificate, choose **Update** to install over the existing app. Keep the existing app installed. See the [installation guide](docs/INSTALL.md) for backups and signing conflicts.
+**All 3 languages (`English`, `Tiếng Việt`, `简体中文`) are now unified inside one APK:** Open **Options** (`MENU`) in-game and tap the active-language button to pick a language with a **2-step Confirm / Cancel popup** (`Cancel` keeps Wine running; `Confirm` cleanly relaunches into the selected language). Install over `B.0.2` (**Update — never uninstall**) to keep saves (`yourdata/`) 100% intact.
 
-Full release notes & fixes: **[GitHub Release `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)** · Build history & rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)** ([Previous `v3.20.1-B.0.1`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.1))
+Full release notes & fixes: **[GitHub Release `v3.20.1-B.0.6`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.6)** · Build history & rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)** ([Previous `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2))
 
 | Edition | Size | Summary | Direct Download |
 | :--- | :---: | :--- | :---: |
-| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | English localization | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download English B.0.2 APK"></a> |
-| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | Vietnamese localization | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Vietnamese B.0.2 APK"></a> |
-| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | Original Chinese edition | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Chinese Raw B.0.2 APK"></a> |
+| **`[All-in-One]` CN · EN · VI (`B.0.6`)** | `497.25 MiB` (`521.4 MB`) | Unified **CN · EN · VI** standalone APK with Options 2-step language switch, `OPT 1–13` FPS optimizations & `PAD` controls. | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.6/PvZ-Hybrid-Classic-3.20.1-CN-EN-VI-B.0.6.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download All-in-One B.0.6 APK"></a> |
 
 <details>
-<summary><b>🔐 APK Verification &amp; SHA-256 Checksums (`v3.20.1-B.0.2`)</b></summary>
+<summary><b>🔐 APK Verification &amp; SHA-256 Checksum (`v3.20.1-B.0.6`)</b></summary>
 
-- **Package Name:** `com.pvzh.cls` · **Version:** `3.20.1` (`versionCode: 3201`) · **Build ID:** `B.0.2`
+- **Package Name:** `com.pvzh.cls` · **Version:** `3.20.1` (`versionCode: 3201`) · **Build ID:** `B.0.6`
 - **Signing Certificate SHA-256:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 
 | File | Exact Bytes | SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk` | `406,554,840` | `c299cf884bc665fa244455c9a01ea029f237676f8f5b08c80be987d80b0f8098` |
-| `PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk` | `406,718,680` | `f3c00fc4db478ce06c3872cc30ca0b910d5dbf16b53966b030da6aef1c0cedb5` |
-| `PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk` | `408,393,944` | `799db80d71d0441073a26cc3a8da03accb87332a6f41e1d9cc70b15b079f110e` |
+| `PvZ-Hybrid-Classic-3.20.1-CN-EN-VI-B.0.6.apk` | `521,406,824` | `53704479a51bd23527af1fbf3559c671647a7b7e2893597631d4351d92b9ce2a` |
 
 </details>
 
@@ -94,7 +90,7 @@ Full release notes & fixes: **[GitHub Release `v3.20.1-B.0.2`](https://github.co
 
 *Plants vs. Zombies: Hybrid Classic* (*植物大战僵尸杂交版经典版*) was built as a Windows PopCap C++ binary mod, so it normally requires manual Winlator setup on mobile and only renders GBK Chinese text. This suite packages everything into one standalone Android app:
 
-- **Zero Emulator Hassle, Floating `PAD` Controls &amp; Clean Shutdown:** Bundled standalone runtime (`com.pvzh.cls`) with no root, no manual container import, and no external Winlator installation required. Includes a draggable **`PAD`** toolbar (live **`30 / 60 / 90 / 120 FPS`** switcher, **Quick Hotkeys** strip, **Hero D-Pad**, **Drag**, **Opacity**, **Keyboard**, **Menu**) and cleanly tears down Wine processes on exit without auto-restarting.
+- **Zero Emulator Hassle, Floating `PAD` Controls &amp; Clean Shutdown:** Bundled standalone runtime (`com.pvzh.cls`) with no root, no manual container import, and no external Winlator installation required. Includes a draggable **`PAD`** toolbar (live **`30 / 60 / 90 / 120 FPS`** switcher, **Quick Hotkeys** strip, **Hero D-Pad**, **Drag**, **Opacity**, **Keyboard**, **Menu**) and cleanly exits on quit and auto-relaunches seamlessly on confirmed language switches (non-destructive Cancel).
 - **Native `1080x600` Mobile Widescreen &amp; 1-Tap Touch:** Automatically launches in true `1080x600` widescreen edge-to-edge on phone displays (0 sidebars, 0 clipped right-side menus), fixes axis-independent `TouchpadView` coordinates, and fixes 1-tap `Menu` &amp; `Shovel` responsiveness across every mode (including `I, Zombie`).
 - **Live `30 / 60 / 90 / 120 FPS` + `50.5–89.2 FPS` Non-Combat + Exact `100.00 Hz` Speed Parity (`OPT 1–13` + `gdi42` O(1) Glyph Atlas):** Powered by **`VirGL`** + **`WineD3D` GL (`csmt=0`, FBO, `VideoMemorySize=512`)**, Box64 fast dynarec, `detectBigCoreAffinity()`, `gdi42.dll` O(1) Glyph Atlas, and 13 binary engine optimizations (1-Quad Baked Seed-Card Atlas, Universal 12-Page `DrawTrianglesTex` Sprite Atlas + `3072`-vertex batcher, `HasSeedType` O(1) memo, occluded `PoolEffect` &amp; `Board::Draw` culling, zero-syscall `fps_cap.bin` pacer). Verified on **TECNO LG8n (Helio G99, 90 Hz)**: **all non-combat screens reach `50.5–89.2 FPS`** (SeedChooser all 5 Survival maps **`62.6–67.1 FPS`**), exact **`100.00 Hz` (`-10s/10.0s`)** game speed across `30 / 60 / 120 FPS`, and **`0` crashes** over continuous soak testing.
 - **Gameplay &amp; Stability Fixes (`patch_exe_fixes.py` + `ViewLawn` Sync):** Fixed `ViewLawn` (`Xem Bãi Cỏ`) soft-lock, `I, Zombie` free-spawn exploit &amp; 1-tap `Menu`, long-session `LAA` (`>2 GB` heap) signed-pointer crash, 30+ Hero Mode &amp; Reanimation crash guards, Almanac O(1) LUT, and cleaned `NewOptionsDialog`.

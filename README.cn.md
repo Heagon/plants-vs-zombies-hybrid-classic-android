@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2"><img src="https://img.shields.io/badge/%E5%8F%91%E5%B8%83%E7%89%88%E6%9C%AC-v3.20.1--B.0.2-238636?style=flat-square&logo=android&logoColor=white" alt="版本 v3.20.1-B.0.2"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA-B.0.2_(%E6%9C%80%E6%96%B0)-0969da?style=flat-square" alt="构建历史"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.6"><img src="https://img.shields.io/badge/%E5%8F%91%E5%B8%83%E7%89%88%E6%9C%AC-v3.20.1--B.0.6-238636?style=flat-square&logo=android&logoColor=white" alt="版本 v3.20.1-B.0.6"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA-B.0.6_(%E6%9C%80%E6%96%B0)-0969da?style=flat-square" alt="构建历史"></a>
   <a href="docs/INSTALL.md#cn-简体中文"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md#cn-简体中文"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
   <a href="CREDITS.md#cn-简体中文"><img src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E5%8C%85%E5%90%8D-com.pvzh.cls-8957e5?style=flat-square" alt="包名 com.pvzh.cls"></a>
@@ -34,31 +34,27 @@
 ---
 
 <a id="downloads"></a>
-## 📥 独立整合 APK 下载 — `v3.20.1` (构建 `B.0.2` · 最新)
+## 📥 三语合一独立整合 APK 下载 — `v3.20.1` (构建 `B.0.6` · 最新)
 
-**设备要求：** Android 8.0 或以上、64 位 ARM（arm64-v8a），约 1.8 GB 可用空间。
+**设备要求：** Android 8.0 或以上、64 位 ARM（`arm64-v8a`），约 1.8 GB 可用空间。
 
-**更新或切换版本前：** 请先备份存档。安装包兼容且包名、签名一致时，请选择**更新**以覆盖安装，并保留已安装的应用。备份与签名冲突处理见[安装指南](docs/INSTALL.md#cn-简体中文)。
+**单个 APK 内置 `简体中文` · `English` · `Tiếng Việt` 三语言：** 在游戏 **菜单 (Options)** 中点击当前语言按钮，即可通过 **选择语言 -> 确认 / 取消** 两步弹窗切换语言（点击 **取消** 保持 Wine 运行不断开，点击 **确认** 自动重启生效）。支持直接覆盖 `B.0.2` 升级并完整保留 `yourdata/` 存档。
 
-完整更新日志与修复清单：**[GitHub Release `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)** · 构建历史与旧版归档：**[`CHANGELOG.md`](CHANGELOG.md)**（[基线版 `v3.20.1-B.0.1`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.1)）
+完整更新日志与修复清单：**[GitHub Release `v3.20.1-B.0.6`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.6)** · 构建历史与旧版归档：**[`CHANGELOG.md`](CHANGELOG.md)**（[上一版 `v3.20.1-B.0.2`](https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/tag/v3.20.1-B.0.2)）
 
-| 语言版本 | 文件大小 | 版本说明 | 直接下载 |
+| 版本 | 文件大小 | 版本说明 | 直接下载 |
 | :--- | :---: | :--- | :---: |
-| **`[CN]` 中文原版 (`B.0.2`)** | `389.47 MiB` (`408.4 MB`) | 中文原版 | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版 B.0.2 APK"></a> |
-| **`[EN]` English (`B.0.2`)** | `387.72 MiB` (`406.6 MB`) | 英文版 | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载英文版 B.0.2 APK"></a> |
-| **`[VI]` Bản Việt Hóa (`B.0.2`)** | `387.88 MiB` (`406.7 MB`) | 越南语版 | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.2/PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载越化版 B.0.2 APK"></a> |
+| **`[All-in-One]` CN · EN · VI (`B.0.6`)** | `497.25 MiB` (`521.4 MB`) | 三语合一独立 APK（内置选项两步切语弹窗、`OPT 1–13` 帧率优化与 `PAD` 触控栏） | <a href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/releases/download/v3.20.1-B.0.6/PvZ-Hybrid-Classic-3.20.1-CN-EN-VI-B.0.6.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载三语合一 B.0.6 APK"></a> |
 
 <details>
-<summary><b>🔐 APK 校验信息与 SHA-256 哈希表 (`v3.20.1-B.0.2`)</b></summary>
+<summary><b>🔐 APK 校验信息与 SHA-256 哈希表 (`v3.20.1-B.0.6`)</b></summary>
 
-- **应用包名：** `com.pvzh.cls` · **版本号：** `3.20.1` (`versionCode: 3201`) · **构建编号：** `B.0.2`
-- **统一签名证书 SHA-256：** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
+- **包名：** `com.pvzh.cls` · **版本：** `3.20.1` (`versionCode: 3201`) · **构建：** `B.0.6`
+- **发布签名证书 SHA-256：** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 
-| 文件名 | 精确字节数 | SHA-256 |
+| 文件名 | 字节数 | SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Hybrid-Classic-3.20.1-Chinese-Raw-B.0.2.apk` | `408,393,944` | `799db80d71d0441073a26cc3a8da03accb87332a6f41e1d9cc70b15b079f110e` |
-| `PvZ-Hybrid-Classic-3.20.1-English-B.0.2.apk` | `406,554,840` | `c299cf884bc665fa244455c9a01ea029f237676f8f5b08c80be987d80b0f8098` |
-| `PvZ-Hybrid-Classic-3.20.1-Vietnamese-B.0.2.apk` | `406,718,680` | `f3c00fc4db478ce06c3872cc30ca0b910d5dbf16b53966b030da6aef1c0cedb5` |
+| `PvZ-Hybrid-Classic-3.20.1-CN-EN-VI-B.0.6.apk` | `521,406,824` | `53704479a51bd23527af1fbf3559c671647a7b7e2893597631d4351d92b9ce2a` |
 
 </details>
 
